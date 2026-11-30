@@ -16,6 +16,6 @@ node_modules
 *.glg
 *.glo
 *.gls
-*.ist
+*.bbl
 _minted
 _minted-work
