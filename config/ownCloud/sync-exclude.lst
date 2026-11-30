@@ -13,5 +13,9 @@ node_modules
 *.synctex(busy)
 *.synctex.gz
 *.data.minted
+*.glg
+*.glo
+*.gls
+*.ist
 _minted
 _minted-work
