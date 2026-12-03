@@ -54,6 +54,13 @@
     "*.pdf": "latex-workshop-pdf-hook"
   },
   "latex-workshop.formatting.latex": "latexindent",
+  "latex-workshop.formatting.latexindent.args": [
+    "-m",
+    "-c",
+    "%DIR%/",
+    "%TMPFILE%",
+    "-y=defaultIndent: '%INDENT%',modifyLineBreaks:textWrapOptions:columns:120"
+  ],
   "latex-workshop.latex.tools": [
     {
       "name": "latexmk",
