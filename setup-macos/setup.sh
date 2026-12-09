@@ -191,6 +191,29 @@ EOF
 git config --global core.excludesfile ~/.gitignore_global
 
 
+cat > ~/Library/KeyBindings/DefaultKeyBinding.dict <<-EOF
+	{
+	    /* Home/End -> Start/End of Line */
+	    "\UF729"  = "moveToBeginningOfLine:";
+	    "\UF72B"  = "moveToEndOfLine:";
+	    "$\UF729" = "moveToBeginningOfLineAndModifySelection:";
+	    "$\UF72B" = "moveToEndOfLineAndModifySelection:";
+
+	    /* Ctrl + Home/End -> Top/Bottom of Document */
+	    "^\UF729" = "moveToBeginningOfDocument:";
+	    "^\UF72B" = "moveToEndOfDocument:";
+	    "^$\UF729" = "moveToBeginningOfDocumentAndModifySelection:";
+	    "^$\UF72B" = "moveToEndOfDocumentAndModifySelection:";
+
+	    /* Page Up/Page Down -> Move Cursor with Scroll */
+	    "\UF72C"  = "pageUp:";
+	    "\UF72D"  = "pageDown:";
+	    "$\UF72C" = "pageUpAndModifySelection:";
+	    "$\UF72D" = "pageDownAndModifySelection:";
+	}
+EOF
+
+
 source <(curl https://gist.githubusercontent.com/kamui545/c810eccf6281b33a53e094484247f5e8/raw/c4f32fd8ed4bea9629b84b2858357d735192c75a/dock_functions.sh)
 declare -a DOCK_APPS=(
 	'/Applications/Firefox.app'
