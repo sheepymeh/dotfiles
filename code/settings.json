@@ -33,6 +33,7 @@
   "github.copilot.nextEditSuggestions.enabled": true,
   "gitlens.telemetry.enabled": false,
   "latex-workshop.latex.autoClean.run": "onBuilt",
+  "python.analysis.autoImportCompletions": true,
   "python.useEnvironmentsExtension": false,
   "security.workspace.trust.enabled": false,
   "security.workspace.trust.startupPrompt": "never",
