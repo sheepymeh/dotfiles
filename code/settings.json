@@ -32,9 +32,10 @@
   "git.enableSmartCommit": true,
   "github.copilot.nextEditSuggestions.enabled": true,
   "gitlens.telemetry.enabled": false,
-  "latex-workshop.latex.autoClean.run": "onBuilt",
   "python.analysis.autoImportCompletions": true,
   "python.useEnvironmentsExtension": false,
+  "remote.SSH.connectTimeout": 60,
+  "remote.SSH.reconnectionGraceTime": 86400,
   "security.workspace.trust.enabled": false,
   "security.workspace.trust.startupPrompt": "never",
   "telemetry.telemetryLevel": "off",
@@ -46,14 +47,30 @@
   "window.zoomLevel": 0,
   "workbench.colorTheme": "Catppuccin Mocha",
   "workbench.iconTheme": "catppuccin-mocha",
+  "workbench.secondarySideBar.showLabels": false,
   "workbench.welcomePage.walkthroughs.openOnInstall": false,
 
   "verilog.project.enabled": true,
   "verilog.linting.linter": "verilator",
 
+  "gitlens.graph.details.location": "auto",
+  "gitlens.graph.changesColumn.enabled": true,
+  "gitlens.graph.scrollMarkers.additionalTypes": [
+    "remoteBranches"
+  ],
+  "gitlens.graph.branchesVisibility": "current",
+  
+  "claudeCode.preferredLocation": "sidebar",
+  "claudeCode.newLook": true,
+  "claudeCode.systemNotifications": true,
+  "claudeCode.contextUsageThreshold": 0,
+  "claudeCode.hideOnboarding": true,
+  "claudeCode.escapeStopsClaude": false,
+
   "workbench.editorAssociations": {
     "*.pdf": "latex-workshop-pdf-hook"
   },
+  "latex-workshop.latex.autoClean.run": "onBuilt",
   "latex-workshop.formatting.latex": "latexindent",
   "latex-workshop.formatting.latexindent.args": [
     "-m",
@@ -80,10 +97,19 @@
       }
     }
   ],
+  "github.copilot.enable": {
+    "latex": false
+  },
+
   "[python]": {
     "editor.codeActionsOnSave": {
       "source.fixAll.ruff": "explicit",
       "source.organizeImports.ruff": "explicit"
     }
-  }
+  },
+
+  "files.watcherExclude": {
+    "**/.bloop/**": true,
+    "**/.metals/**/*.{java,scala}": true
+  },
 }
