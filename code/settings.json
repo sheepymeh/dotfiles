@@ -6,14 +6,12 @@
   "editor.fontFamily": "'JetBrainsMono Nerd Font Mono', 'JetBrains Mono', 'Roboto Mono', monospace",
 
   "chat.tips.enabled": false,
-  "claudeCode.preferredLocation": "panel",
-  "claudeCode.contextUsageThreshold": 0,
-  "claudeCode.hideOnboarding": true,
-  "claudeCode.escapeStopsClaude": false
   "debug.onTaskErrors": "debugAnyway",
   "editor.fontLigatures": true,
   "editor.fontSize": 13,
   "editor.formatOnPaste": true,
+  "editor.formatOnSave": true,
+  "editor.formatOnSaveMode": "modificationsIfAvailable",
   "editor.insertSpaces": false,
   "editor.minimap.enabled": false,
   "editor.renderWhitespace": "boundary",
@@ -22,8 +20,6 @@
   "explorer.confirmDelete": false,
   "explorer.confirmDragAndDrop": false,
   "files.autoSave": "onWindowChange",
-  "editor.formatOnSave": true,
-  "editor.formatOnSaveMode": "modificationsIfAvailable",
   "files.eol": "\n",
   "files.insertFinalNewline": true,
   "files.trimTrailingWhitespace": true,
@@ -38,6 +34,7 @@
   "remote.SSH.reconnectionGraceTime": 86400,
   "security.workspace.trust.enabled": false,
   "security.workspace.trust.startupPrompt": "never",
+  "telemetry.feedback.enabled": false,
   "telemetry.telemetryLevel": "off",
   "terminal.integrated.enableMultiLinePasteWarning": "never",
   "terminal.integrated.scrollback": 10000,
@@ -46,6 +43,7 @@
   "window.menuBarVisibility": "toggle",
   "window.zoomLevel": 0,
   "workbench.colorTheme": "Catppuccin Mocha",
+  "workbench.enableExperiments": false,
   "workbench.iconTheme": "catppuccin-mocha",
   "workbench.secondarySideBar.showLabels": false,
   "workbench.welcomePage.walkthroughs.openOnInstall": false,
@@ -53,19 +51,19 @@
   "verilog.project.enabled": true,
   "verilog.linting.linter": "verilator",
 
-  "gitlens.graph.details.location": "auto",
   "gitlens.graph.changesColumn.enabled": true,
+  "gitlens.graph.details.location": "auto",
   "gitlens.graph.scrollMarkers.additionalTypes": [
     "remoteBranches"
   ],
   "gitlens.graph.branchesVisibility": "current",
   
-  "claudeCode.preferredLocation": "sidebar",
-  "claudeCode.newLook": true,
-  "claudeCode.systemNotifications": true,
   "claudeCode.contextUsageThreshold": 0,
-  "claudeCode.hideOnboarding": true,
   "claudeCode.escapeStopsClaude": false,
+  "claudeCode.hideOnboarding": true,
+  "claudeCode.newLook": true,
+  "claudeCode.preferredLocation": "sidebar",
+  "claudeCode.systemNotifications": true,
 
   "workbench.editorAssociations": {
     "*.pdf": "latex-workshop-pdf-hook"
