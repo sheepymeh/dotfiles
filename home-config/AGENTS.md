@@ -37,6 +37,7 @@ Check logs to make sure the correct number of tests ran to avoid tests that repo
 Avoid unnecessary use of `cat` in code and runtime
 When running commands, minimize the amount of context spent on command output
 Do not read the entire output of commands that may generate large amounts of output, prefer quiet options (or head/tail if not available), log to a scratchpad if necessary
+Prefer harness provided tools over CLI tools (e.g. Read over cat)
 
 ### Version control
 
